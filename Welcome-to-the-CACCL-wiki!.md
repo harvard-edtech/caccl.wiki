@@ -1,5 +1,3 @@
-# Welcome to the caccl wiki!
-
 ### ✓&nbsp;&nbsp;FAQ
 ### ✓&nbsp;&nbsp;Discussions
 ### ×&nbsp;&nbsp;Docs
